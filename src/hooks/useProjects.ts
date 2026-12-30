@@ -4,7 +4,7 @@ import { useCallback } from 'react';
 import { Project, ProjectStage, ProjectsByCategory, CategoryWithProjects } from '@/types/projects';
 
 const projects: ProjectsByCategory = {
-    'wip-not-working': [
+    'wip-alpha': [
         {
             id: 'slop-9a1b2c3d-4e5f-6789-abcd-ef0123456789',
             title: 'Slop',
@@ -24,8 +24,6 @@ const projects: ProjectsByCategory = {
             date: 2026,
             stage: 'wip-not-working',
         },
-    ],
-    'wip-alpha': [
         {
             id: 'ai-cli-b2c3d4e5-6f78-9012-bcde-f12345678901',
             title: 'AI CLI',
